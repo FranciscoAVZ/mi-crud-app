@@ -2,19 +2,32 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gestión de Tareas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi CRUD App</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="container">
-    <h1>To-Do List</h1>
-    <form id="task-form">
-      <input type="text" id="title" placeholder="Título" required />
-      <input type="date" id="dueDate" />
-      <button type="submit">Agregar</button>
-    </form>
-    <ul id="tasks"></ul>
+    <section id="login-section">
+      <h2>Iniciar Sesión</h2>
+      <form id="login-form">
+        <input type="text"    id="username"     placeholder="Usuario" required />
+        <input type="password" id="password"     placeholder="Contraseña" required />
+        <button type="submit">Acceder</button>
+      </form>
+      <p id="login-error" class="error-msg"></p>
+    </section>
+
+    <section id="dashboard" class="hidden">
+      <h1>Gestión de Tareas</h1>
+      <form id="task-form">
+        <input type="text" id="title" placeholder="Título (mín. 3 letras)" required />
+        <input type="date" id="dueDate" />
+        <button type="submit">Agregar</button>
+      </form>
+      <ul id="tasks"></ul>
+    </section>
+
   </div>
   <script src="script.js"></script>
 </body>
